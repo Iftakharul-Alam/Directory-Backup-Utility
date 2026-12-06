@@ -1,0 +1,32 @@
+Directory Backup Utility
+
+Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Backup Format: ZIP
+External Libraries: None required
+
+Software features
+- Full directory backup: Back up folders and subfolders.
+- ZIP compression: Create compressed backup archives.
+- Automatic backups: Configure a recurring interval while the application is running.
+- Backup retention: Keep a specified number of recent snapshots.
+- SHA-256 verification: Verify backed-up files against their recorded checksums.
+- Safe restoration: Restore backups into an empty directory without overwriting existing files.
+- Progress tracking: Display files processed and operation progress.
+- Backup history: Record successful and failed operations.
+- CSV export: Export backup activity records.
+- Offline operation: No internet connection or API key required.
+
+
+How to install and run
+1. Download and extract the ZIP file.
+2. Open the extracted folder in VS Code or a terminal.
+3. Execute:
+Bash
+python directory_backup_utility.py
+
+4. Select the Source Folder you want to back up.
+5. Select a separate Backup Destination.
+6. Choose the number of snapshots to retain.
+7. Click Backup Now.
+8. Use Verify ZIP or Restore ZIP when needed.
